@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insect Detail Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="w-full h-screen font-[Merriweather] relative flex">
+      <div class="left h-full w-1/2 bg-zinc-100 px-5 py-3">
+        <div class="leftnav font-[helvetica] px-8 flex items-center gap-10">
+          <h4 class="uppercase font-semibold text-xl">Insect</h4>
+          <div class="rounded-full bg-gray-200 text-zinc-700 font-medium tracking-wide w-48 py-2 px-4">
+            <i class="ri-search-line mr-5"></i> Search...
+          </div>
+        </div>
+        <div class="leftmid flex items-center mt-20">
+          <div class="left">
+            <h3 class="font-semibold text-5xl rotate-270">Classification</h3>
+          </div>
+          <div class="right font-[helvetica] w-[30%]">
+            <div class="rightinner pb-3 flex gap-2">
+              <span class="w-2 h-2 mt-2 rounded-full bg-red-500"> </span>
+              <div class="border-b w-full border-gray-200">
+                <h5>Class:</h5>
+                <h6>Insecta</h6>
+              </div>
+            </div>
+            <div class="rightinner pb-3 flex gap-2">
+              <span class="w-2 h-2 mt-2 rounded-full bg-red-500"> </span>
+              <div class="border-b w-full border-gray-200">
+                <h5>Order:</h5>
+                <h6>Coleoptera</h6>
+              </div>
+            </div>
+            <div class="rightinner gap-2 pb-3 flex">
+              <span class="w-2 h-2 mt-2 rounded-full bg-red-500"> </span>
+              <div class="border-b w-full border-gray-200">
+                <h5>Family:</h5>
+                <h6>Cerambycidae</h6>
+              </div>
+            </div>
+            <div class="rightinner flex gap-2 pb-3">
+              <span class="w-2 h-2 mt-2 rounded-full bg-red-500"> </span>
+              <div class="border-b w-full border-gray-200">
+                <h5>Sub-Family:</h5>
+                <h6>Cerambycinae</h6>
+              </div>
+            </div>
+            <div class="rightinner gap-2 pb-3 flex">
+              <span class="w-2 h-2 mt-2 rounded-full bg-red-500"> </span>
+              <div class="border-b w-full border-gray-200">
+                <h5>Tribe:</h5>
+                <h6>Callicromatini</h6>
+              </div>
+            </div>
+            <div class="rightinner gap-2 pb-3 flex">
+              <span class="w-2 h-2 mt-2 rounded-full bg-red-500"> </span>
+              <div class="border-b w-full border-gray-200">
+                <h5>Genus:</h5>
+                <h6>Pachyteria</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-full object-cover"
+        src="./assets/rename.png"
+        alt=""
+      />
+      <div class="right w-1/2 bg-[#B9362C]">
+        <div class="rightnav flex items-center px-5 py-3 gap-10">
+          <div class="navlinks font-[helvetica] tracking-wide font-medium capitalize flex gap-5 w-full justify-center">
+            <h5 class="text-white">Home</h5>
+            <h5 class="text-white">Shop</h5>
+            <h5 class="text-white">About</h5>
+            <h5 class="text-white">Gallery</h5>
+            <h5 class="text-white">Contact</h5>
+          </div>
+        </div>
+        <div class="w-full flex justify-center px-10">
+          <div
+            class="rightcontent w-1/2 mt-15 flex flex-col items-start justify-center"
+          >
+            <h3 class="font-semibold text-5xl ml-5 text-white">
+              Pachyteria <br />
+              equestris
+            </h3>
+            <div class="insectinfo font-[helvetica] flex items-center gap-2">
+              <div
+                class="icon flex flex-col justify-between pr-5 border-r h-[80%] border-white"
+              >
+                <img class="" src="./assets/beetle.png" alt="" />
+                <h6 class="text-white text-center text-sm font-semibold">
+                  32 mm
+                </h6>
+              </div>
+              <div class="flex flex-col text-white gap-5 p-6">
+                <!-- Row 1: Locality -->
+                <div class="flex items-center gap-4">
+                  <svg
+                    class="w-5 h-5 shrink-0"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"
+                    />
+                  </svg>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="text-xs">Locality:</span>
+                    <span class="text-sm font-semibold">Malaysia</span>
+                  </div>
+                </div>
+
+                <!-- Row 2: Sex -->
+                <div class="flex items-center gap-4">
+                  <svg
+                    class="w-5 h-5 shrink-0"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    viewBox="0 0 24 24"
+                  >
+                    <circle cx="12" cy="10" r="4" />
+                    <line x1="12" y1="14" x2="12" y2="21" />
+                    <line x1="9" y1="18" x2="15" y2="18" />
+                    <line x1="17" y1="3" x2="21" y2="3" />
+                    <line x1="21" y1="3" x2="21" y2="7" />
+                    <line x1="21" y1="3" x2="15" y2="9" />
+                  </svg>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="text-xs">Sex:</span>
+                    <span class="text-sm font-semibold">Male</span>
+                  </div>
+                </div>
+
+                <!-- Row 3: Size -->
+                <div class="flex items-center gap-4">
+                  <svg
+                    class="w-5 h-5 shrink-0"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M3 7h18M3 12h18M3 17h18"
+                    />
+                    <rect
+                      x="2"
+                      y="5"
+                      width="20"
+                      height="14"
+                      rx="1"
+                      stroke-width="1.5"
+                    />
+                    <line x1="7" y1="5" x2="7" y2="19" />
+                    <line x1="12" y1="5" x2="12" y2="19" />
+                    <line x1="17" y1="5" x2="17" y2="19" />
+                  </svg>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="text-xs">Size:</span>
+                    <span class="text-sm font-semibold">32 mm / 12 mm</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-xl px-4  w-72">
+              <h2 class="text-white text-3xl font-bold mb-5">$5.99</h2>
+
+              <div class="flex font-[helvetica] capitalize flex-col gap-4">
+                <!-- Toggle 1 -->
+                <div class="flex items-center gap-3">
+                  <label
+                    class="relative inline-flex items-center cursor-pointer flex-shrink-0"
+                  >
+                    <input type="checkbox" class="sr-only peer" />
+                    <div
+                      class="w-11 h-6 bg-white/30 rounded-full peer peer-checked:bg-white/70 after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-[18px] after:w-[18px] after:transition-all peer-checked:after:translate-x-5"
+                    ></div>
+                  </label>
+                  <span class="text-white text-sm">View detailed antennae</span>
+                </div>
+
+                <!-- Toggle 2 -->
+                <div class="flex items-center gap-3">
+                  <label
+                    class="relative inline-flex items-center cursor-pointer flex-shrink-0"
+                  >
+                    <input type="checkbox" class="sr-only peer" />
+                    <div
+                      class="w-11 h-6 bg-white/30 rounded-full peer peer-checked:bg-white/70 after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-[18px] after:w-[18px] after:transition-all peer-checked:after:translate-x-5"
+                    ></div>
+                  </label>
+                  <span class="text-white text-sm">View underside</span>
+                </div>
+              </div>
+              <button class="bg-zinc-200 font-[helvetica] font-medium text-red-800 mt-5 rounded-sm py-3 px-6">
+                Add to collection
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
